@@ -1,0 +1,36 @@
+--- AUDIT BOT RESULT ---
+Based on my analysis of the expense report against the provided Company Travel and Expense Policy (Policy ID: T&E-2025), I have identified the following violations:
+
+***
+
+### **Violation 1: Improper Airfare Class**
+
+*   **Violation:** The employee booked a Business Class ticket for an international flight with a duration of 7 hours. The policy only permits Business Class for international flights longer than 8 
+hours.
+*   **Rule Citation:** This violates Policy section 3, Air Travel, which states: "Business class travel is permitted only for international flights longer than 8 hours and requires VP-level approval."
+*   **Recommendation:** The claim should be adjusted. The employee should be reimbursed for the cost of an equivalent Economy class ticket for the same flight. The difference in cost between the Business Class and Economy Class fare should not be reimbursed.
+
+### **Violation 2: Lack of Pre-Approval for High-Cost Item**
+
+*   **Violation:** The flight ticket expense of $1,200 exceeds the $1,000 threshold that requires pre-approval. The report does not indicate that pre-approval was obtained.
+*   **Rule Citation:** This violates Policy section 2, Expense Approval, which states: "Expenses exceeding $1,000 require pre-approval from a department head."
+*   **Recommendation:** The expense should be routed to the employee's department head for retroactive approval. The employee should be reminded of the pre-approval policy for future expenses.      
+
+### **Violation 3: Reimbursement Claim for Alcohol**
+
+*   **Violation:** The meal expense description explicitly states that it "Included one glass of wine." Alcohol is a non-reimbursable expense.
+*   **Rule Citation:** This violates Policy section 4, Meals, which states: "Alcohol is not a reimbursable expense."
+*   **Recommendation:** The claim for the meal should be partially denied. The employee must provide an itemized receipt to separate the cost of the wine from the cost of the food. Only the portion 
+of the bill for the food is eligible for reimbursement.
+
+--- CITED POLICY SECTIONS ---
+- Company Travel and Expense Policy
+
+Policy ID: T&E-2025
+
+1. General Principles:
+   - All expenses must be reasonable, necessary, and directly related t...
+- 6. Non-Reimbursable Expenses:
+   - The company will not reimburse for personal items, entertainment (e.g., movie tickets, sporting events), gym fees, ...
+
+--- Audit Complete ---
